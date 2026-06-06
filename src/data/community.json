@@ -1,0 +1,27 @@
+{
+  "users": [
+    { "id": "1", "username": "Sarah Joseph", "points": 2840, "badge": "Quiz Champion", "telegramId": "@sarahj" },
+    { "id": "2", "username": "Michael Ade", "points": 2150, "badge": "Devotional Star", "telegramId": "@michaelade" },
+    { "id": "3", "username": "Esther Paul", "points": 1890, "badge": "Puzzle Master", "telegramId": "@estherp" },
+    { "id": "4", "username": "David Okon", "points": 1560, "badge": "Helping Hand", "telegramId": "@davidokon" },
+    { "id": "5", "username": "Grace Bamidele", "points": 1420, "badge": "Active Member", "telegramId": "@graceb" },
+    { "id": "6", "username": "John Peter", "points": 1280, "badge": "Discussion Leader", "telegramId": "@johnp" },
+    { "id": "7", "username": "Faith Abraham", "points": 1150, "badge": "Memory Verse Champ", "telegramId": "@faitha" },
+    { "id": "8", "username": "Samuel Musa", "points": 980, "badge": "Community Builder", "telegramId": "@samuelm" },
+    { "id": "9", "username": "Ruth Nwachukwu", "points": 870, "badge": "Prayer Partner", "telegramId": "@ruthn" },
+    { "id": "10", "username": "Daniel Kofi", "points": 760, "badge": "Bible Quiz Star", "telegramId": "@dankofi" },
+    { "id": "11", "username": "Peace Okafor", "points": 650, "badge": "Active Member", "telegramId": "@peaceo" },
+    { "id": "12", "username": "Joseph Mensah", "points": 540, "badge": "New Member", "telegramId": "@josephm" },
+    { "id": "13", "username": "Mary James", "points": 430, "badge": "Discussion Participant", "telegramId": "@maryj" },
+    { "id": "14", "username": "Timothy Adebayo", "points": 320, "badge": "New Member", "telegramId": "@timothya" },
+    { "id": "15", "username": "Hannah Yusuf", "points": 210, "badge": "New Member", "telegramId": "@hannahy" }
+  ],
+  "rewards": [
+    { "id": "1", "title": "Airtime & Data", "description": "Redeem your RP for MTN, Glo, Airtel and other network airtime bundles.", "pointsRequired": 500, "available": true },
+    { "id": "2", "title": "Custom Role", "description": "Get a custom role in the Telegram community with special permissions.", "pointsRequired": 1000, "available": true },
+    { "id": "3", "title": "Community Shoutout", "description": "Get a special shoutout in the community announcements channel.", "pointsRequired": 1500, "available": true },
+    { "id": "4", "title": "Premium Access", "description": "Exclusive access to premium channels and early content.", "pointsRequired": 2500, "available": true },
+    { "id": "5", "title": "Ambassador Status", "description": "Become a recognized Rhema Ambassador across the community.", "pointsRequired": 5000, "available": true },
+    { "id": "6", "title": "Exclusive NFT Badge", "description": "Mint an exclusive Rhema Rewards NFT badge.", "pointsRequired": 10000, "available": true }
+  ]
+}
